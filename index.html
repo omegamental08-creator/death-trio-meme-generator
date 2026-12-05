@@ -104,7 +104,7 @@ function render(){
   ctx.drawImage(bg,0,0,W,H);
   drawPhoto();
   put(document.getElementById('title').value, ZT, 68, TITLE_FONT, 22, 1.18);
-  put(document.getElementById('sub').value, ZS, 50, SUB_FONT, 16, 1.25);
+  put(document.getElementById('sub').value, ZS, 38, SUB_FONT, 14, 1.25);
   return cv.toDataURL('image/png');
 }
 document.getElementById('file').onchange=e=>{
